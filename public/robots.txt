@@ -1,0 +1,14 @@
+# robots.txt for VK IAS ACADEMY
+# https://vkiasacademy.com
+
+User-agent: *
+Allow: /
+
+# Public content API: search engines need it to render pages
+Allow: /api/public/
+
+# Private areas
+Disallow: /admin
+Disallow: /api/
+
+Sitemap: https://vkiasacademy.com/sitemap.xml
